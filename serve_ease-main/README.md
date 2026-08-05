@@ -61,11 +61,7 @@ assets/
 .
 .
 .
-⚙️ **Installation & Setup**
- - git clone https://github.com/sathish0416/serve_ease.git
- - cd serve_ease
- - flutter pub get
- - flutter run
+ 
 
 **License**
 Licensed under the MIT License — refer to the LICENSE file for details.
